@@ -1,0 +1,14 @@
+pandas;
+numpy; 
+scikit-learn;
+torch;
+torchvision;
+torchaudio;
+xgboost;
+lightgbm;
+catboost;
+optuna;
+autogluon.tabular;
+matplotlib;
+jupyter;
+ipykernel

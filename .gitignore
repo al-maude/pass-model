@@ -1,0 +1,9 @@
+# Virtual environments
+.venv/
+.venv-1/
+
+# CSV files
+*.csv
+
+# Autogluon models
+AutogluonModels/
